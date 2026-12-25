@@ -1,0 +1,3310 @@
+{
+  "startUrl": "https://www.openmusic.ai/",
+  "crawledAt": "2026-12-25T22:30:21.907Z",
+  "counts": {
+    "routes": 8,
+    "controls": 260,
+    "network": 17,
+    "apiCalls": 17
+  },
+  "stoppedEarly": true,
+  "routes": [
+    {
+      "url": "https://www.openmusic.ai/",
+      "path": "/",
+      "status": 200,
+      "title": "Free AI Music Generator & AI Music Tools | OpenMusic AI",
+      "description": "Use OpenMusic AI, the free all-in-one AI music generator, to create full songs and lyrics from text. Turn your ideas into studio-quality music instantly.",
+      "headings": [
+        {
+          "level": 1,
+          "text": "AI Music Generator"
+        },
+        {
+          "level": 2,
+          "text": "Why Choose Us?"
+        },
+        {
+          "level": 3,
+          "text": "100% Royalty-Free"
+        },
+        {
+          "level": 3,
+          "text": "Studio-Quality Audio"
+        },
+        {
+          "level": 3,
+          "text": "All-in-One Creation"
+        },
+        {
+          "level": 2,
+          "text": "Discover What Users Create with our AI Music Generator"
+        },
+        {
+          "level": 2,
+          "text": "BEST AI Music Generator For Everyone"
+        },
+        {
+          "level": 2,
+          "text": "AI Music Tools for Easy Music Creation"
+        },
+        {
+          "level": 3,
+          "text": "AI Lyric Writing"
+        },
+        {
+          "level": 3,
+          "text": "AI Text to Music"
+        },
+        {
+          "level": 3,
+          "text": "Split Vocals and Instrumentals"
+        },
+        {
+          "level": 3,
+          "text": "AI Mastering"
+        },
+        {
+          "level": 3,
+          "text": "Download & Share"
+        },
+        {
+          "level": 2,
+          "text": "Complete AI Music Creation Without Breaking the Bank"
+        },
+        {
+          "level": 3,
+          "text": "Free"
+        },
+        {
+          "level": 2,
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "level": 3,
+          "text": "What is an AI Music Generator?"
+        },
+        {
+          "level": 3,
+          "text": "How does OpenMusic work?"
+        },
+        {
+          "level": 3,
+          "text": "Is OpenMusic’s AI Music Generator Free?"
+        },
+        {
+          "level": 3,
+          "text": "Which is the Best AI Music Generator?"
+        },
+        {
+          "level": 3,
+          "text": "Can I use the generated music for commercial purposes?"
+        },
+        {
+          "level": 3,
+          "text": "Do I need music experience to use OpenMusic?"
+        },
+        {
+          "level": 3,
+          "text": "Can I customize the genre, mood, or instruments of my song?"
+        },
+        {
+          "level": 3,
+          "text": "What makes OpenMusic different from other AI music tools?"
+        },
+        {
+          "level": 3,
+          "text": "Will music platforms like Spotify or YouTube recommend AI-generated music?"
+        },
+        {
+          "level": 2,
+          "text": "Create Original Songs with our AI Music Generator"
+        }
+      ],
+      "controls": [
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Close announcement",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "English",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Sign In",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "label": "on",
+          "name": "_R_199fqqmkivb_",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "English",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "AI Music Generator",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Simple",
+          "name": "radix-_R_ar2ltpfqqmkivb_-trigger-simple",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Custom",
+          "name": "radix-_R_ar2ltpfqqmkivb_-trigger-custom",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "on",
+          "name": "hh-instrumental",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "textarea",
+          "type": "",
+          "label": "Describe the music you want to generate, e.g. 'A relaxing piano piece ",
+          "name": "prompt",
+          "placeholder": "Describe the music you want to generate, e.g. 'A relaxing pi",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Country",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Folk",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Rock",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Blues",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Classical",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Disco",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Funk",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Emotional",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Joyous",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Sad",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Angry",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Aggressive",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Gentle",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Warm",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Cold",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Festive",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Nostalgic",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Romantic",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Passionate",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Soothing",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "More",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "submit",
+          "label": "Generate AI Music Now",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "label": "false",
+          "name": "instrumental",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Monthly",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Yearly -30%",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Choose Plan",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Choose Plan",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Choose Plan",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Choose Plan",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Current Plan",
+          "name": "",
+          "placeholder": "",
+          "disabled": true
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "What is an AI Music Generator?",
+          "name": "radix-_R_6eltpfqqmkivb_",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "How does OpenMusic work?",
+          "name": "radix-_R_aeltpfqqmkivb_",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Is OpenMusic’s AI Music Generator Free?",
+          "name": "radix-_R_eeltpfqqmkivb_",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Which is the Best AI Music Generator?",
+          "name": "radix-_R_ieltpfqqmkivb_",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Can I use the generated music for commercial purposes?",
+          "name": "radix-_R_meltpfqqmkivb_",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Do I need music experience to use OpenMusic?",
+          "name": "radix-_R_qeltpfqqmkivb_",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Can I customize the genre, mood, or instruments of my song?",
+          "name": "radix-_R_ueltpfqqmkivb_",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "What makes OpenMusic different from other AI music tools?",
+          "name": "radix-_R_12eltpfqqmkivb_",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Will music platforms like Spotify or YouTube recommend AI-generated mu",
+          "name": "radix-_R_16eltpfqqmkivb_",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "English",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        }
+      ],
+      "forms": [
+        {
+          "action": "",
+          "method": "GET",
+          "fields": [
+            {
+              "name": "prompt",
+              "type": "textarea"
+            },
+            {
+              "name": "instrumental",
+              "type": "hidden"
+            }
+          ]
+        }
+      ],
+      "media": {
+        "audio": 0,
+        "video": 0,
+        "canvas": 0
+      },
+      "words": 2012,
+      "text": "🎤 Studio Singing and 🐶 Pet Singing are now available. Try Music Video AI Music Generator AI Lyrics Generator AI Music Tools AI Stem Splitter AI Vocal Remover AI Music Mastering AI Singing Voice Generator AI Song Cover Generator AI MIDI Editor AI Audio to MIDI AI Rap Generator AI Photo to Music Generator AI MIDI Generator Lofi Converter Key & BPM Finder BPM Tapper Resources API English English 日本語 한국어 Deutsch Español Français Português 简体中文 繁體中文 Tiếng Việt Sign In AI Music Generator Create songs ready for Spotify, YouTube, and TikTok with OpenMusic AI Music Generator. Describe your sound, choose a mood, and watch it become a royalty-free song. AI Music Generator AI Lyrics Generator Vocal Remover AI Mastering More Tools Simple Custom Instrumental Only Country Folk Rock Blues Classical Disco Funk Emotional Joyous Sad Angry Aggressive Gentle Warm Cold Festive Nostalgic Romantic Passionate Soothing More Generate AI Music Now Free to try — credits are only used after you confirm on the next page. Why Choose Us? Advanced AI features to turn your creativity into revenue — faster, easier, and fully commercial-ready. Commercial Ready 100% Royalty-Free Say goodbye to copyright strikes and licensing fees. Every track generated by Our AI Music Generator is designed for commercial use, fully licensed and ready for YouTube, Spotify, TikTok, and any platform you choose. Advanced AI Studio-Quality Audio All AI-generated tracks are crisp, detailed, and studio-ready. Professional mixing, mastering, and production quality that rivals human-made music, ready to publish and monetize instantly. Complete Toolkit All-in-One Creation From AI mastering to stem separation, OpenMusic AI gives you a complete set of creative tools — everything you need to produce release-ready, monetizable music in one place. Generate AI Music Now Discover What Users Create with our AI Music Generator Explore original music made with our AI Music Generator — simple prompts, infinite creativity, and unique styles from creators worldwide. Epic Orchestral Adventure Lo-fi Study Beats Chill Relaxed Piano Jazz Smooth Sax EDM Festival Drop Hip-Hop Trap Vibes Ambient Rain & Nature Generate AI Music Now BEST AI Music Generator For Everyone OpenMusic makes music creation effortless, giving artists, hobbyists, and businesses the power to generate original songs and covers across all genres with professional quality and commercial rights. 🎶 AI Music Across All Genres Turn lyrics, prompts, or pure imagination int",
+      "linkCount": 138
+    },
+    {
+      "url": "https://www.openmusic.ai/ai-music-generator",
+      "path": "/ai-music-generator",
+      "status": 200,
+      "title": "OpenMusic AI Music Generator | Royalty-Free AI Music",
+      "description": "Generate royalty-free, commercial-ready songs in seconds with OpenMusic AI Music Generator. Create full tracks up to 8 minutes, customize genre, mood and instruments, and download for Spotify, YouTube",
+      "headings": [
+        {
+          "level": 1,
+          "text": "AI Music Generator for Free"
+        },
+        {
+          "level": 2,
+          "text": "Real Songs Made with Our AI Music Generator"
+        },
+        {
+          "level": 2,
+          "text": "BEST AI MUSIC GENERATOR"
+        },
+        {
+          "level": 2,
+          "text": "Uncover the Creative Power of Our AI Music Generator"
+        },
+        {
+          "level": 3,
+          "text": "Turn Ideas into Unique Melodies"
+        },
+        {
+          "level": 3,
+          "text": "Create Complete Tracks in Just Moments"
+        },
+        {
+          "level": 3,
+          "text": "Turn Personal Lyrics into Real Performances"
+        },
+        {
+          "level": 3,
+          "text": "Own Royalty-Free Tracks Instantly"
+        },
+        {
+          "level": 2,
+          "text": "AI Music Generator Guide"
+        },
+        {
+          "level": 2,
+          "text": "Turn Ideas into Songs with Our AI Music Generator"
+        },
+        {
+          "level": 3,
+          "text": "Describe Your Vision"
+        },
+        {
+          "level": 3,
+          "text": "AI Generates Your Music"
+        },
+        {
+          "level": 3,
+          "text": "Download and Use"
+        },
+        {
+          "level": 2,
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "level": 3,
+          "text": "How can I make AI Music?"
+        },
+        {
+          "level": 3,
+          "text": "How does OpenMusic AI Music Generator work?"
+        },
+        {
+          "level": 3,
+          "text": "Can I use the generated music for commercial purposes?"
+        },
+        {
+          "level": 3,
+          "text": "How long does it take to generate music?"
+        },
+        {
+          "level": 3,
+          "text": "Will music platforms like Spotify or YouTube recommend AI-generated music?"
+        },
+        {
+          "level": 2,
+          "text": "Turn Your Ideas into Music Now"
+        }
+      ],
+      "controls": [
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Close announcement",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Collapse Sidebar",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Start for Free",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Login",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Create Music",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "My Music",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Prompt",
+          "name": "radix-_R_3bslfiv99fqqmkivb_-trigger-SIMPLE",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Own Lyrics",
+          "name": "radix-_R_3bslfiv99fqqmkivb_-trigger-ADVANCED",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "V3",
+          "name": "radix-_R_4rbslfiv99fqqmkivb_",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "textarea",
+          "type": "",
+          "label": "Describe the music you want to generate, e.g. 'A relaxing piano piece ",
+          "name": "prompt",
+          "placeholder": "Describe the music you want to generate, e.g. 'A relaxing pi",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Audio",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Lyrics",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Instrumental Only",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Country",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Folk",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Rock",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Blues",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Classical",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Disco",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Funk",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Emotional",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Joyous",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Sad",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Angry",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Aggressive",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Gentle",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Warm",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Cold",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Festive",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Nostalgic",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Romantic",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Passionate",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Soothing",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "More",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Decrease number of songs to generate",
+          "name": "",
+          "placeholder": "",
+          "disabled": true
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "label": "Number of Songs to Generate",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Increase number of songs to generate",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "label": "false",
+          "name": "instrumental",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "submit",
+          "label": "Generate Music for Free Now",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Preview More of Our Showcases",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "How can I make AI Music?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "How does OpenMusic AI Music Generator work?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "Can I use the generated music for commercial purposes?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "How long does it take to generate music?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "Will music platforms like Spotify or YouTube recommend AI-generated mu",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "English",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        }
+      ],
+      "forms": [
+        {
+          "action": "",
+          "method": "GET",
+          "fields": [
+            {
+              "name": "prompt",
+              "type": "textarea"
+            },
+            {
+              "name": "",
+              "type": "text"
+            },
+            {
+              "name": "instrumental",
+              "type": "hidden"
+            }
+          ]
+        }
+      ],
+      "media": {
+        "audio": 0,
+        "video": 0,
+        "canvas": 0
+      },
+      "words": 810,
+      "text": "🎤 Studio Singing and 🐶 Pet Singing are now available. Try Music Video Create Music AI Lyrics Generator Music Editor Song Cover Music Video Music Tools Pricing Feedback Start for Free Login Prompt Own Lyrics V3 Prompt Audio Lyrics Instrumental Only Inspiration Country Folk Rock Blues Classical Disco Funk Emotional Joyous Sad Angry Aggressive Gentle Warm Cold Festive Nostalgic Romantic Passionate Soothing More Number of Songs to Generate Need Ideas? Write an Awesome Rap Turn Photo to Music Generate Music for Free Now AI Music Generator for Free Explore some music examples generated by AI Aggressive Trap Rap Vibes for Energy Boost 03:01 Aggressive Rap Energy Smooth Saxophone Groove for Party Nights 03:09 Smooth Saxphone Party Groovy Tech House Festival Drop with Female Vocals 02:47 Groovy Tech House Female Vocal Preview More of Our Showcases Real Songs Made with Our AI Music Generator Explore music made with OpenMusic AI and find inspiration for your own creative journey. Epic Orchestral Adventure for Cinematic Journeys 03:38 Epic Orchestral Cinematic Lofi Study Beat with Smooth Rhodes Vibes 02:46 Lofi Study Vibe Rhodes Peaceful Relaxed Piano Solo for Calm Moments 03:11 Relaxed Piano Solo Peaceful Smooth Saxophone Groove for Party Nights 04:19 Smooth Saxphone Party Groovy Tech House Festival Drop with Female Vocals 03:23 Groovy Tech House Female Vocal Aggressive Trap Rap Vibes for Energy Boost 03:25 Aggressive Rap Energy Create AI Music Now BEST AI MUSIC GENERATOR Uncover the Creative Power of Our AI Music Generator Discover the core features of the AI Music Maker Online — from idea to finished track, all in one seamless workflow. Turn Ideas into Unique Melodies Type a simple mood or write full lyrics. The AI Music Generator transforms your words into complete songs with melodies, harmonies, and vocals. Try AI Music Generator Now Create Complete Tracks in Just Moments Skip the slow and complicated process of traditional production. Our AI Music Generator delivers finished songs in seconds, ready to play and share. Generate Music Instantly Turn Personal Lyrics into Real Performances Choose male or female voices and let the AI sing your lyrics with smooth, natural vocals that fit your track. Turn Lyrics into Songs Own Royalty-Free Tracks Instantly Every song you generate is yours to use. Release it online, add it to videos, or play it anywhere without extra fees or copyright issues. Start Creating Free Music AI Music Generator Guide Turn Ideas into Songs with",
+      "linkCount": 91
+    },
+    {
+      "url": "https://www.openmusic.ai/lyric-studio",
+      "path": "/lyric-studio",
+      "status": 200,
+      "title": "AI Lyrics Studio | Best Online AI Song Writing Tool",
+      "description": "Meet AI Lyrics Studio on OpenMusic AI. Write song lyrics with GPT, Claude, Gemini and more. Compare versions, refine freely, and turn lyrics into music instantly.",
+      "headings": [
+        {
+          "level": 1,
+          "text": "AI Lyrics Generator"
+        },
+        {
+          "level": 2,
+          "text": "History"
+        },
+        {
+          "level": 2,
+          "text": "What is AI Lyrics Studio?"
+        },
+        {
+          "level": 2,
+          "text": "A Smarter Way to Write Song Lyrics with AI"
+        },
+        {
+          "level": 2,
+          "text": "How AI Lyrics Studio Works"
+        },
+        {
+          "level": 2,
+          "text": "From a Blank Page to a Full Song in Three Steps"
+        },
+        {
+          "level": 3,
+          "text": "Describe Your Idea in Natural Language"
+        },
+        {
+          "level": 3,
+          "text": "Generate and Compare Across Multiple AI Models"
+        },
+        {
+          "level": 3,
+          "text": "Refine, Confirm, and Create Music"
+        },
+        {
+          "level": 2,
+          "text": "AI Lyrics Studio Features"
+        },
+        {
+          "level": 2,
+          "text": "Everything You Need to Write and Build Songs in One Place"
+        },
+        {
+          "level": 3,
+          "text": "Multi-Model Lyric Generation"
+        },
+        {
+          "level": 3,
+          "text": "Free-Form Prompting, No Templates Required"
+        },
+        {
+          "level": 3,
+          "text": "Side-by-Side Version Comparison"
+        },
+        {
+          "level": 2,
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "level": 3,
+          "text": "Which AI models are available for writing song lyrics in the Studio?"
+        },
+        {
+          "level": 3,
+          "text": "Can I use the generated lyrics to create a full song online?"
+        },
+        {
+          "level": 3,
+          "text": "Are the songs generated through this tool royalty-free?"
+        },
+        {
+          "level": 3,
+          "text": "How is this different from a standard AI lyrics generator form?"
+        },
+        {
+          "level": 3,
+          "text": "What kind of support is available if I run into issues with my account or plan?"
+        },
+        {
+          "level": 2,
+          "text": "Start Your Next Song in the AI Lyrics Studio"
+        }
+      ],
+      "controls": [
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Close announcement",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Collapse Sidebar",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Start for Free",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Login",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "1 models",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "2 models",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "3 models",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "4 models",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "6 models",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "GPT-5.5",
+          "name": "radix-_r_1s_",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Fullscreen",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Gemini 3.1 Pro",
+          "name": "radix-_r_1v_",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Fullscreen",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Claude Opus 4.8",
+          "name": "radix-_r_22_",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Fullscreen",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Grok 4.3",
+          "name": "radix-_r_25_",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Fullscreen",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Attach images",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "textarea",
+          "type": "",
+          "label": "Prompt to generate lyrics...",
+          "name": "",
+          "placeholder": "Prompt to generate lyrics...",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Expand input",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Generate 4",
+          "name": "",
+          "placeholder": "",
+          "disabled": true
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "Which AI models are available for writing song lyrics in the Studio?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "Can I use the generated lyrics to create a full song online?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "Are the songs generated through this tool royalty-free?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "How is this different from a standard AI lyrics generator form?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "What kind of support is available if I run into issues with my account",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "English",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        }
+      ],
+      "forms": [],
+      "media": {
+        "audio": 0,
+        "video": 0,
+        "canvas": 0
+      },
+      "words": 858,
+      "text": "🎤 Studio Singing and 🐶 Pet Singing are now available. Try Music Video Create Music AI Lyrics Generator Music Editor Song Cover Music Video Music Tools Pricing Feedback Start for Free Login AI Lyrics Generator History No drafts yet. Start prompting below! GPT-5.5 Fullscreen Awaiting your prompt Gemini 3.1 Pro Fullscreen Awaiting your prompt Claude Opus 4.8 Fullscreen Awaiting your prompt Grok 4.3 Fullscreen Awaiting your prompt Generate 4 What is AI Lyrics Studio? A Smarter Way to Write Song Lyrics with AI AI Lyrics Studio is an open-ended lyric writing workspace inside OpenMusic AI. Unlike fixed-form generators, it lets you describe your creative needs in natural language, run them through top AI models, compare outputs side by side, and refine until the lyrics feel right. Once you confirm a version, one click sends it straight into music generation. It solves the biggest pain point in AI song writing: getting stuck in rigid templates that kill creative flow. Try Now How AI Lyrics Studio Works From a Blank Page to a Full Song in Three Steps AI Lyrics Studio gives you a flexible, model-powered writing flow. Describe your idea, generate lyrics across multiple AI models, compare and refine, then push confirmed lyrics directly into music creation. 1 Describe Your Idea in Natural Language Type what you want in plain English — mood, theme, story, structure, or even a rough line you already have. No dropdowns, no forced categories. The AI Lyrics Studio reads your intent and gets to work. 2 Generate and Compare Across Multiple AI Models Run your prompt through GPT-5.5, Claude Opus 4.8, Gemini 3.1 Pro, Grok 4.3, Deepseek v4 Pro, Kimi 2.6, or Qwen 3.7 — all inside one workspace. See how each model interprets your idea and pick the version that fits best. 3 Refine, Confirm, and Create Music Keep adjusting with follow-up prompts until the lyrics land exactly where you want them. Confirm the final version and hit Create Music — your completed lyrics carry over into the music generation flow automatically. Start Writing AI Lyrics Studio Features Everything You Need to Write and Build Songs in One Place AI Lyrics Studio combines multi-model AI song writing, free-form prompting, version comparison, and direct music creation into a single connected workflow — no copy-pasting, no switching tabs. Multi-Model Lyric Generation Access seven leading AI models — GPT-5.5, Gemini 3.1 Pro, Claude Opus 4.8, Grok 4.3, Deepseek v4 Pro, Kimi 2.6, and Qwen 3.7 — from one screen. Each m",
+      "linkCount": 88
+    },
+    {
+      "url": "https://www.openmusic.ai/ai-stem-splitter",
+      "path": "/ai-stem-splitter",
+      "status": 200,
+      "title": "OpenMusic AI Stem Splitter | Split Songs into Vocals, Drums, Bass & Instruments",
+      "description": "Separate any song into individual stems with OpenMusic AI Stem Splitter. Extract vocals, drums, bass, and instrument tracks using advanced AI audio separation. Ideal for remixing, sampling, karaoke, a",
+      "headings": [
+        {
+          "level": 1,
+          "text": "AI Stem Splitter"
+        },
+        {
+          "level": 2,
+          "text": "The Ultimate AI Stem Splitter"
+        },
+        {
+          "level": 2,
+          "text": "Unlock the Power of AI Stem Splitter"
+        },
+        {
+          "level": 2,
+          "text": "BEST AI STEM SPLITTER"
+        },
+        {
+          "level": 2,
+          "text": "Why Our AI Stem Splitter Leads the Way"
+        },
+        {
+          "level": 3,
+          "text": "Split songs into multiple stems"
+        },
+        {
+          "level": 3,
+          "text": "Extract clean vocals"
+        },
+        {
+          "level": 3,
+          "text": "High-quality audio separation"
+        },
+        {
+          "level": 3,
+          "text": "Flexible use for any project"
+        },
+        {
+          "level": 2,
+          "text": "AI Stem Splitter For Everyone"
+        },
+        {
+          "level": 2,
+          "text": "AI Stem Splitter for Complete Music Control"
+        },
+        {
+          "level": 3,
+          "text": "Remix Production & Sampling"
+        },
+        {
+          "level": 3,
+          "text": "Live Performances & Covers"
+        },
+        {
+          "level": 3,
+          "text": "Sound Design & Creative Editing"
+        },
+        {
+          "level": 2,
+          "text": "Easy Stem Splitting Process"
+        },
+        {
+          "level": 2,
+          "text": "Split Any Song into Stems in 3 Steps"
+        },
+        {
+          "level": 3,
+          "text": "Choose Your Song"
+        },
+        {
+          "level": 3,
+          "text": "AI Performs Stem Separation"
+        },
+        {
+          "level": 3,
+          "text": "Download and Use"
+        },
+        {
+          "level": 2,
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "level": 3,
+          "text": "What is AI Stem Splitter?"
+        },
+        {
+          "level": 3,
+          "text": "How to split a song into stems?"
+        },
+        {
+          "level": 3,
+          "text": "What is the best stem separator?"
+        },
+        {
+          "level": 3,
+          "text": "How do I split stems from music?"
+        },
+        {
+          "level": 3,
+          "text": "Will stem splitting affect music quality?"
+        },
+        {
+          "level": 2,
+          "text": "Turn Tracks into Stems with AI Stem Splitter"
+        }
+      ],
+      "controls": [
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Close announcement",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Collapse Sidebar",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Start for Free",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Login",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Upload Music Support MP3, WAV, OGG, M4A, AAC, FLAC, WMA",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "From My Music No Audio Track Selected",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "4-Stem Split Separate into 4 tracks: vocals, drums, bass, others 2 cre",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "6-Stem Split Separate into 6 tracks: vocals, drums, bass, guitar, pian",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "12-stem split Lead & backing vocals, drums, percussion, bass, guitars,",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "AI Multi-Stem Split · up to 12 stems Only for AI-generated music · Voc",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Pro Split 81 separable stems, precisely isolate the instruments you pi",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Separate Stems for Free Now 2",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "View Stems",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "What is AI Stem Splitter?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "How to split a song into stems?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "What is the best stem separator?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "How do I split stems from music?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "Will stem splitting affect music quality?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "English",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        }
+      ],
+      "forms": [],
+      "media": {
+        "audio": 0,
+        "video": 0,
+        "canvas": 0
+      },
+      "words": 990,
+      "text": "🎤 Studio Singing and 🐶 Pet Singing are now available. Try Music Video Create Music AI Lyrics Generator Music Editor Song Cover Music Video Music Tools Pricing Feedback Start for Free Login AI Stem Splitter Source Audio Upload Music Support MP3, WAV, OGG, M4A, AAC, FLAC, WMA From My Music No Audio Track Selected Separation Mode 4-Stem Split Separate into 4 tracks: vocals, drums, bass, others 2 credits 6-Stem Split Separate into 6 tracks: vocals, drums, bass, guitar, piano, others 2 credits 12-stem split Lead & backing vocals, drums, percussion, bass, guitars, keys, synth, strings, winds and other. From 5 credits/min AI Multi-Stem Split · up to 12 stems Only for AI-generated music · Vocals, Backing Vocals, Drums, Bass, Guitar, Keys, Strings, Brass, Woodwinds, Percussion, Synth, FX 10 credits Pro Split 81 separable stems, precisely isolate the instruments you pick Billed by stems & duration Separate Stems for Free Now 2 AI Stem Splitter Show Case 01:40 The Fate of Ophelia Bass, Drums, Instrumental, Vocals View Stems The Ultimate AI Stem Splitter Unlock the Power of AI Stem Splitter Hear how any track can be separated into vocals, drums, bass, and other instruments with our AI Stem Splitter. Clean Audio Separation in seconds, perfect for karaoke, remixes, and professional music projects. 00:00/03:46 Loading tracks... Bass L L L 0 0 0 R R R 75 75 75 Drums L L L 0 0 0 R R R 75 75 75 Instrumental L L L 0 0 0 R R R 75 75 75 Vocals L L L 0 0 0 R R R 75 75 75 Split Your First Song Free BEST AI STEM SPLITTER Why Our AI Stem Splitter Leads the Way Our AI Stem Splitter makes Audio Separation simple and precise. From vocals to drums, it gives creators full control over every layer of their music. Split songs into multiple stems Upload any track and get separate stems for vocals, drums, bass, and other instruments. Perfect for DJs, remixers, and anyone who needs full music control. Split Music Now Extract clean vocals Isolate studio-quality vocals from any song with precision. Great for mashups, acapellas, or teaching tools for singers. Get Vocal Stems High-quality audio separation Our AI Stem Splitter guarantees minimal distortion, delivering stems that sound clear and professional. Producers and musicians can confidently use them in serious projects. Try Pro Stem Split Flexible use for any project Use your separated stems in remixes, live shows, YouTube content, or classroom lessons. Fast, flexible, and royalty-free for creative freedom. Download Stems Now AI Stem Sp",
+      "linkCount": 91
+    },
+    {
+      "url": "https://www.openmusic.ai/ai-vocal-remover",
+      "path": "/ai-vocal-remover",
+      "status": 200,
+      "title": "OpenMusic AI Vocal Remover | Separate Vocals & Instrumentals Online",
+      "description": "Remove vocals from any song instantly with OpenMusic AI Vocal Remover. Create clean acapella and instrumental tracks using advanced AI stem separation. Perfect for karaoke, remixing, sampling, and mus",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Best Free AI Voice Remover"
+        },
+        {
+          "level": 2,
+          "text": "The Ultimate AI Vocal Remover"
+        },
+        {
+          "level": 2,
+          "text": "Unlock the Power of AI Vocal Remover"
+        },
+        {
+          "level": 2,
+          "text": "BEST AI VOCAL REMOVER"
+        },
+        {
+          "level": 2,
+          "text": "What Makes Our Vocal Remover Different"
+        },
+        {
+          "level": 3,
+          "text": "Remove vocals instantly"
+        },
+        {
+          "level": 3,
+          "text": "Extract clear acapellas"
+        },
+        {
+          "level": 3,
+          "text": "High-quality separation"
+        },
+        {
+          "level": 3,
+          "text": "Use tracks anywhere"
+        },
+        {
+          "level": 2,
+          "text": "The Perfect AI Vocal Remover"
+        },
+        {
+          "level": 2,
+          "text": "AI Vocal Remover for All Creative Needs"
+        },
+        {
+          "level": 3,
+          "text": "Karaoke & Singing Practice"
+        },
+        {
+          "level": 3,
+          "text": "Song Covers & Remixes"
+        },
+        {
+          "level": 3,
+          "text": "Video, Film & Podcast Editing"
+        },
+        {
+          "level": 2,
+          "text": "Smart Vocal Remover Process"
+        },
+        {
+          "level": 2,
+          "text": "Get Pure Vocals And Instrumentals In 3 Steps"
+        },
+        {
+          "level": 3,
+          "text": "Choose Your Song"
+        },
+        {
+          "level": 3,
+          "text": "AI Splits Vocals and Music"
+        },
+        {
+          "level": 3,
+          "text": "Download and Use"
+        },
+        {
+          "level": 2,
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "level": 3,
+          "text": "What is AI Vocal Remover?"
+        },
+        {
+          "level": 3,
+          "text": "What is the best vocal remover?"
+        },
+        {
+          "level": 3,
+          "text": "Is OpenMusic's Vocal Remover free online?"
+        },
+        {
+          "level": 3,
+          "text": "Can I use Vocal Remover to create karaoke tracks?"
+        },
+        {
+          "level": 3,
+          "text": "Will Vocal Remover keep my music quality?"
+        },
+        {
+          "level": 2,
+          "text": "Ready to Try Our AI Vocal Remover Today?"
+        }
+      ],
+      "controls": [
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Close announcement",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Collapse Sidebar",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Start for Free",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Login",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Upload Music Support MP3, WAV, OGG, M4A, AAC, FLAC, WMA",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "From My Music No Audio Track Selected",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Separate Stems for Free Now 2",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "View Stems",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "What is AI Vocal Remover?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "What is the best vocal remover?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "Is OpenMusic's Vocal Remover free online?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "Can I use Vocal Remover to create karaoke tracks?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "Will Vocal Remover keep my music quality?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "English",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        }
+      ],
+      "forms": [],
+      "media": {
+        "audio": 0,
+        "video": 0,
+        "canvas": 0
+      },
+      "words": 885,
+      "text": "🎤 Studio Singing and 🐶 Pet Singing are now available. Try Music Video Create Music AI Lyrics Generator Music Editor Song Cover Music Video Music Tools Pricing Feedback Start for Free Login AI Vocal Remover Source Audio Upload Music Support MP3, WAV, OGG, M4A, AAC, FLAC, WMA From My Music No Audio Track Selected Separate Stems for Free Now 2 Best Free AI Voice Remover Discover some examples generated by our AI 01:40 Golden Vocals, Instrumental View Stems The Ultimate AI Vocal Remover Unlock the Power of AI Vocal Remover Discover how any track can be split into vocals or instrumental with our AI Vocal Separator. Clean separation in seconds, perfect for karaoke, remixes, and music projects. 00:00/03:14 Vocals L L L 0 0 0 R R R 75 75 75 Instrumental L L L 0 0 0 R R R 75 75 75 Try Vocal Remover Now BEST AI VOCAL REMOVER What Makes Our Vocal Remover Different Our AI Vocal Remover makes it easy to split any track into clear vocals and instrumentals. It’s fast, accurate, and built for creators who need clean separation for music projects. Remove vocals instantly Upload any song and our Acapella Extractor quickly separates the voice from the music, giving you a clean instrumental track. Perfect for karaoke lovers and creators who need background music without vocals. Create Instrumentals Now Extract clear acapellas Isolate the vocals from your favorite tracks with studio-like clarity. Ideal for remix artists who want standalone vocals or DJs looking to blend fresh vocal lines into their sets. Get Acapella Tracks High-quality separation Our AI Vocal Splitter ensures minimal distortion and no major loss of quality, even with complex songs. Musicians and producers can confidently use the separated tracks in their professional projects. Try High-Quality Split Use tracks anywhere Download your instrumentals or vocals and use them across any project — from live performances to YouTube videos. Teachers, performers, and content creators benefit from fast, flexible access. Get Vocals Now The Perfect AI Vocal Remover AI Vocal Remover for All Creative Needs Whether you’re remixing, singing, or editing video content, OpenMusic AI Vocal Remover lets you separate vocals and instrumentals with clarity and precision — ready for any creative workflow. Karaoke & Singing Practice Turn any track into a clean backing version and sing along with studio clarity. The AI Vocal Remover transforms your favorite songs into karaoke-ready instrumentals for rehearsals, live performances, or vo",
+      "linkCount": 91
+    },
+    {
+      "url": "https://www.openmusic.ai/ai-mastering",
+      "path": "/ai-mastering",
+      "status": 200,
+      "title": "OpenMusic AI Mastering | Online Song Mastering Tool for Professional Sound",
+      "description": "Master your songs online with OpenMusic AI Mastering. Enhance loudness, clarity, and balance using AI-powered mastering technology. Upload your track, choose a reference sound, and get a professional-",
+      "headings": [
+        {
+          "level": 1,
+          "text": "AI Music Mastering for Free"
+        },
+        {
+          "level": 2,
+          "text": "The Ultimate AI Mastering Tool"
+        },
+        {
+          "level": 2,
+          "text": "From Demo to Pro in Minutes"
+        },
+        {
+          "level": 2,
+          "text": "BEST AI MASTERING TOOL"
+        },
+        {
+          "level": 2,
+          "text": "Make Every Track Sound Professional"
+        },
+        {
+          "level": 3,
+          "text": "Balance and Clarity"
+        },
+        {
+          "level": 3,
+          "text": "Match Professional Loudness"
+        },
+        {
+          "level": 3,
+          "text": "Style Matching with Reference Tracks"
+        },
+        {
+          "level": 3,
+          "text": "Pro-Level Mastering in Minutes"
+        },
+        {
+          "level": 2,
+          "text": "Perfect AI Mastering Tool"
+        },
+        {
+          "level": 2,
+          "text": "AI Music Mastering for Studio-Quality Sound"
+        },
+        {
+          "level": 3,
+          "text": "Instant Loudness & Clarity"
+        },
+        {
+          "level": 3,
+          "text": "Reference Matching Made Simple"
+        },
+        {
+          "level": 3,
+          "text": "Perfect for Music & Media Projects"
+        },
+        {
+          "level": 2,
+          "text": "Smart Mastering Steps"
+        },
+        {
+          "level": 2,
+          "text": "Master Any Song in 3 Easy Step"
+        },
+        {
+          "level": 3,
+          "text": "Upload Your Track"
+        },
+        {
+          "level": 3,
+          "text": "Add a Reference Song"
+        },
+        {
+          "level": 3,
+          "text": "Get Your Mastered Track"
+        },
+        {
+          "level": 2,
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "level": 3,
+          "text": "How does AI mastering improve a song?"
+        },
+        {
+          "level": 3,
+          "text": "Can any track be mastered with AI?"
+        },
+        {
+          "level": 3,
+          "text": "How reliable is AI mastering?"
+        },
+        {
+          "level": 3,
+          "text": "Do professional musicians actually use AI mastering?"
+        },
+        {
+          "level": 3,
+          "text": "What is the best AI mastering tool?"
+        },
+        {
+          "level": 2,
+          "text": "Experience Studio-Quality Sound with AI Mastering"
+        }
+      ],
+      "controls": [
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Close announcement",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Collapse Sidebar",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Start for Free",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Login",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Login To Master Your Track Now",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Mastered Audio",
+          "name": "radix-_R_166iinpfiv99fqqmkivb_-trigger-result",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Original Audio",
+          "name": "radix-_R_166iinpfiv99fqqmkivb_-trigger-original",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Mastered Audio",
+          "name": "radix-_R_16aiinpfiv99fqqmkivb_-trigger-result",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Original Audio",
+          "name": "radix-_R_16aiinpfiv99fqqmkivb_-trigger-original",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Mastered Audio",
+          "name": "radix-_R_16eiinpfiv99fqqmkivb_-trigger-result",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Original Audio",
+          "name": "radix-_R_16eiinpfiv99fqqmkivb_-trigger-original",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Mastered Audio",
+          "name": "radix-_R_16iiinpfiv99fqqmkivb_-trigger-result",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Original Audio",
+          "name": "radix-_R_16iiinpfiv99fqqmkivb_-trigger-original",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "How does AI mastering improve a song?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "Can any track be mastered with AI?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "How reliable is AI mastering?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "Do professional musicians actually use AI mastering?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "What is the best AI mastering tool?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "English",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        }
+      ],
+      "forms": [],
+      "media": {
+        "audio": 0,
+        "video": 0,
+        "canvas": 0
+      },
+      "words": 871,
+      "text": "🎤 Studio Singing and 🐶 Pet Singing are now available. Try Music Video Create Music AI Lyrics Generator Music Editor Song Cover Music Video Music Tools Pricing Feedback Start for Free Login AI Mastering Target Music Upload Music Support MP3, WAV, OGG, M4A, AAC, FLAC, WMA From My Music Select from workspace Reference Music Upload Music Support MP3, WAV, OGG, M4A, AAC, FLAC, WMA From My Music Select from workspace Login To Master Your Track Now AI Music Mastering for Free Explore some music examples mastered by AI Dancing on the Breeze.mp3 Neon Nights.mp3 Dive in.mp3 Dawn in LA.mp3 The Ultimate AI Mastering Tool From Demo to Pro in Minutes Compare before and after mastering. Our AI Music Mastering tool enhances clarity, balance, and loudness, making your music sound professional. Jazz 00:00/00:00 Mastered Audio Original Audio Loading track... Loading track... Pop 00:00/00:00 Mastered Audio Original Audio Loading track... Loading track... Electron Dance 00:00/00:00 Mastered Audio Original Audio Loading track... Loading track... Hip Hop 00:00/00:00 Mastered Audio Original Audio Loading track... Loading track... Try AI Mastering Free BEST AI MASTERING TOOL Make Every Track Sound Professional Essential mastering tools that make your music sound professional, whether you're a beginner or a seasoned producer. Balance and Clarity OpenMusic Automatic Mastering adjusts levels across instruments and vocals, ensuring nothing gets lost in the mix. Ideal for artists who want polished results without expensive studio gear. Balance Your Mix Now Match Professional Loudness Bring your songs up to industry-standard loudness without distortion. With OpenMusic AI, DJs and content creators get tracks that sound powerful and clear across streaming platforms and live systems. Boost Your Song Loudness Style Matching with Reference Tracks Upload a reference track and let our AI mastering tool replicate its tonal balance. Perfect for musicians exploring new genres or producers who need consistency across an album. Try Reference Mastering Now Pro-Level Mastering in Minutes Skip long mastering sessions. With OpenMusic AI, you get polished, professional masters in minutes. Music teachers, performers, and hobbyists can save time while still achieving high-quality results. Get Mastered Songs Now Perfect AI Mastering Tool AI Music Mastering for Studio-Quality Sound Refine your mix to perfection. OpenMusic AI Mastering automatically enhances loudness, balance, and clarity — giving your tra",
+      "linkCount": 91
+    },
+    {
+      "url": "https://www.openmusic.ai/ai-singing-voice-generator",
+      "path": "/ai-singing-voice-generator",
+      "status": 200,
+      "title": "AI Singing Voice Generator | Create Your AI Singer Voice",
+      "description": "Use our AI voice singer tool to create the perfect AI-generated singing voice. Upload or record your voice to produce a realistic AI voice for singing any song.",
+      "headings": [
+        {
+          "level": 1,
+          "text": "AI Singing Voice Generator"
+        },
+        {
+          "level": 2,
+          "text": "AI Singing Voice Showcase"
+        },
+        {
+          "level": 2,
+          "text": "Listen to AI Singing Voice Generator in Action"
+        },
+        {
+          "level": 2,
+          "text": "AI Voice Singer Features"
+        },
+        {
+          "level": 2,
+          "text": "Discover the Powerful Features of our AI Singing Voice Generator"
+        },
+        {
+          "level": 3,
+          "text": "Realistic AI Voice Generation"
+        },
+        {
+          "level": 3,
+          "text": "Easily Custom Voice Cloning"
+        },
+        {
+          "level": 3,
+          "text": "Get Multiple Vocal Styles Instantly"
+        },
+        {
+          "level": 3,
+          "text": "High-Quality Audio Output"
+        },
+        {
+          "level": 2,
+          "text": "Online AI Singing Voice Generator"
+        },
+        {
+          "level": 2,
+          "text": "What Will You Create with Our AI Singing Voice Generator?"
+        },
+        {
+          "level": 3,
+          "text": "Experiment with Sound"
+        },
+        {
+          "level": 3,
+          "text": "Create Viral Social Media Content"
+        },
+        {
+          "level": 3,
+          "text": "Break Through Creative Blocks"
+        },
+        {
+          "level": 2,
+          "text": "How to Use AI Singer Voice Generator"
+        },
+        {
+          "level": 2,
+          "text": "Use Our AI Singing Voice Generator in 3 Simple Steps"
+        },
+        {
+          "level": 3,
+          "text": "Create Your AI Voice Model"
+        },
+        {
+          "level": 3,
+          "text": "Customize Your AI Singer"
+        },
+        {
+          "level": 3,
+          "text": "Generate Your AI Singing Voice"
+        },
+        {
+          "level": 2,
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "level": 3,
+          "text": "What is an AI singing voice generator?"
+        },
+        {
+          "level": 3,
+          "text": "How much audio do I need to create an AI singing voice?"
+        },
+        {
+          "level": 3,
+          "text": "Can I use the AI-generated singing voice for commercial projects?"
+        },
+        {
+          "level": 3,
+          "text": "Does my source audio need to be singing?"
+        },
+        {
+          "level": 3,
+          "text": "How is this different from a regular text-to-speech (TTS) tool?"
+        },
+        {
+          "level": 3,
+          "text": "Can I create multiple AI voices?"
+        },
+        {
+          "level": 2,
+          "text": "Ready to Create Songs with Our AI Singing Voice Generator?"
+        }
+      ],
+      "controls": [
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Close announcement",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Collapse Sidebar",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Start for Free",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Login",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Create Voices",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "My Voices",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "input",
+          "type": "",
+          "label": "Please enter a voice name",
+          "name": "",
+          "placeholder": "Please enter a voice name",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Separate vocalsExtract vocals from a full song",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Male",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Female",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Generate for Free Now",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "input",
+          "type": "",
+          "label": "Please enter a voice name",
+          "name": "",
+          "placeholder": "Please enter a voice name",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Separate vocals Extract vocals from a full song",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Male",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Female",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Generate for Free Now",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Original Voice",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "To Be Covered",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Covered",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Original Voice",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "To Be Covered",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Covered",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Original Voice",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "To Be Covered",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Covered",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Original Voice",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "To Be Covered",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Covered",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Original Voice",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "To Be Covered",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Covered",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Original Voice",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "To Be Covered",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Covered",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Original Voice",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "To Be Covered",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Covered",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "What is an AI singing voice generator?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "How much audio do I need to create an AI singing voice?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "Can I use the AI-generated singing voice for commercial projects?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "Does my source audio need to be singing?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "How is this different from a regular text-to-speech (TTS) tool?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "Can I create multiple AI voices?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "English",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        }
+      ],
+      "forms": [],
+      "media": {
+        "audio": 0,
+        "video": 0,
+        "canvas": 0
+      },
+      "words": 970,
+      "text": "🎤 Studio Singing and 🐶 Pet Singing are now available. Try Music Video Create Music AI Lyrics Generator Music Editor Song Cover Music Video Music Tools Pricing Feedback Start for Free Login AI Singing Voice Generator Voice Name Training Audio Upload Music Upload 10-30mins clean vocal-only audio to train your voice Record Click to Start Recording Separate vocals Extract vocals from a full song Uploaded:0s Recommend ~10min 1 min 10 min 30 min Min Good Max Note: Min 1min, Max 30min, Recommend 10min. Gender Of this Voice Male Female Generate for Free Now AI Singing Voice Generator Show Case Original Voice To Be Covered Covered Original Voice To Be Covered Covered Original Voice To Be Covered Covered AI Singing Voice Showcase Listen to AI Singing Voice Generator in Action Instantly hear the studio-quality AI singing voice created by OpenMusic's AI Singing Voice Generator. This powerful AI voice singing tool gives you the freedom to create without limits. Original Voice To Be Covered Covered Original Voice To Be Covered Covered Original Voice To Be Covered Covered Original Voice To Be Covered Covered Create Your Own AI Singing Voice Now AI Voice Singer Features Discover the Powerful Features of our AI Singing Voice Generator We provide the best tools to create a professional AI singer voice for any project. Explore what makes our AI singing voice generator the top choice for creators. Realistic AI Voice Generation Creates incredibly natural and expressive vocals. Our AI voice technology captures realistic tones and emotions for a truly human-like AI-generated singing voice. Generate Your AI Voice Easily Custom Voice Cloning No technical skills needed. Use your own voice or any audio sample to create a unique AI singer voice model. Our platform is designed to be simple and intuitive, making the process of creating an AI-generated singing voice accessible to everyone. Clone a Voice Instantly Get Multiple Vocal Styles Instantly Enjoy a vast library of vocal styles. Whether you need pop, rock, or classical, our AI singing voice generator provides the perfect AI voice singer for your music. Hear your ideas come to life in minutes, not hours. Get a Perfect Vocal Now High-Quality Audio Output Export your tracks in studio-quality formats. The AI voice singer ensures your creations are ready for professional use, from demos to final productions. Download Your AI Singing Voice Online AI Singing Voice Generator What Will You Create with Our AI Singing Voice Generator? Fro",
+      "linkCount": 91
+    },
+    {
+      "url": "https://www.openmusic.ai/ai-song-cover-generator",
+      "path": "/ai-song-cover-generator",
+      "status": 200,
+      "title": "Free AI Song Cover Generator - Create AI Covers | OpenMusic",
+      "description": "Create incredible AI covers online with OpenMusic's AI song cover generator. Train your own voice, choose a song, and get a studio-quality cover in seconds. Try it now!",
+      "headings": [
+        {
+          "level": 1,
+          "text": "AI Song Cover Generator for Free"
+        },
+        {
+          "level": 2,
+          "text": "Free AI Song Cover Generator Showcase"
+        },
+        {
+          "level": 2,
+          "text": "Hear Our AI Song Cover Generator in Action"
+        },
+        {
+          "level": 2,
+          "text": "AI Song Cover Generator Online"
+        },
+        {
+          "level": 2,
+          "text": "Unlock Your Creativity with Our AI Song Cover Generator"
+        },
+        {
+          "level": 3,
+          "text": "Explore a Limitless Voice Universe"
+        },
+        {
+          "level": 3,
+          "text": "Clone Any Voice with AI"
+        },
+        {
+          "level": 3,
+          "text": "Get Studio-Quality Results"
+        },
+        {
+          "level": 3,
+          "text": "Create in Clicks, Not Hours"
+        },
+        {
+          "level": 2,
+          "text": "Best AI Song Cover Generator"
+        },
+        {
+          "level": 2,
+          "text": "AI Song Cover Generator Made for Every Creator"
+        },
+        {
+          "level": 3,
+          "text": "Content Creators & Influencers"
+        },
+        {
+          "level": 3,
+          "text": "Musicians & Producers"
+        },
+        {
+          "level": 3,
+          "text": "Music Fans & Meme Lovers"
+        },
+        {
+          "level": 2,
+          "text": "How AI Song Cover Generator Works"
+        },
+        {
+          "level": 2,
+          "text": "Use Our AI Song Cover Generator in 3 Simple Steps"
+        },
+        {
+          "level": 3,
+          "text": "Choose Your Voice"
+        },
+        {
+          "level": 3,
+          "text": "Add a Song"
+        },
+        {
+          "level": 3,
+          "text": "Generate Your Cover"
+        },
+        {
+          "level": 2,
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "level": 3,
+          "text": "1. How does the AI Song Cover Generator work?"
+        },
+        {
+          "level": 3,
+          "text": "2. Can I use my own voice to make an AI cover?"
+        },
+        {
+          "level": 3,
+          "text": "3. What audio file formats can I upload?"
+        },
+        {
+          "level": 3,
+          "text": "4. How long does it take to generate an AI song cover?"
+        },
+        {
+          "level": 3,
+          "text": "5. Are the AI-generated voices realistic?"
+        },
+        {
+          "level": 3,
+          "text": "6. Can I use the AI-generated song cover for commercial projects?"
+        },
+        {
+          "level": 2,
+          "text": "Ready? Try Our AI Song Cover Generator Now"
+        }
+      ],
+      "controls": [
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Close announcement",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Collapse Sidebar",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Start for Free",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Login",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "All",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Singers",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Celebrity",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Animation",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Game",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "My Voice",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "More",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Advanced",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "label": "Login to process",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Original Model",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Before Cover",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "After Cover",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Original Model",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Before Cover",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "After Cover",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Original Model",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Before Cover",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "After Cover",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Original Model",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Before Cover",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "After Cover",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Original Model",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Before Cover",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "After Cover",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Original Model",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Before Cover",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "After Cover",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Original Model",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "Before Cover",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "After Cover",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "1. How does the AI Song Cover Generator work?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "2. Can I use my own voice to make an AI cover?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "3. What audio file formats can I upload?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "4. How long does it take to generate an AI song cover?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "5. Are the AI-generated voices realistic?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "summary",
+          "type": "",
+          "label": "6. Can I use the AI-generated song cover for commercial projects?",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        },
+        {
+          "tag": "button",
+          "type": "",
+          "label": "English",
+          "name": "",
+          "placeholder": "",
+          "disabled": false
+        }
+      ],
+      "forms": [],
+      "media": {
+        "audio": 0,
+        "video": 0,
+        "canvas": 0
+      },
+      "words": 970,
+      "text": "🎤 Studio Singing and 🐶 Pet Singing are now available. Try Music Video Create Music AI Lyrics Generator Music Editor Song Cover Music Video Music Tools Pricing Feedback Start for Free Login Voice Model All Singers Celebrity Animation Game My Voice Tyla Selena Gomez Sombr Sam Smith Rosalía Rihanna Mariah Carey Lady Gaga J Balvin Gracie Abrams Eminem Cardi B Camila Cabello bbno$ Adele The Kid LAROI Taylor Swift Tate McRae Post Malone Olivia Rodrigo More Song to Cover Upload Music Support MP3, WAV, OGG, M4A, AAC, FLAC, WMA From My Music Select from workspace Main vocals volume 0.0 dB Instrumental volume 0.0 dB Reverb level 50% Advanced Login to process AI Song Cover Generator for Free Explore some music examples covered by AI Original Model Before Cover After Cover Original Model Before Cover After Cover Original Model Before Cover After Cover Free AI Song Cover Generator Showcase Hear Our AI Song Cover Generator in Action Listen to popular songs reimagined with new AI voices. From pop stars to your own voice, the possibilities are endless. Hear the quality for yourself. Original Model Before Cover After Cover Original Model Before Cover After Cover Original Model Before Cover After Cover Original Model Before Cover After Cover Create Your AI Cover Free AI Song Cover Generator Online Unlock Your Creativity with Our AI Song Cover Generator Discover the powerful, creative, and easy-to-use features that make OpenMusic the best AI song cover tool for your next viral hit. Explore a Limitless Voice Universe Instantly access a huge library of AI voices. Cover any song with the voices of pop stars, cartoon characters, or unique models created by your own voice. Explore AI Voices Now Clone Any Voice with AI Want to hear yourself sing a famous ballad? Upload a clean audio sample of your voice (or a friend's) to create a personal, high-quality AI voice model in minutes. Make a Custom AI Voice Get Studio-Quality Results Download your AI-generated song covers in crystal-clear, high-fidelity audio. Your creations will sound professional and are ready to be shared on TikTok, YouTube, and Spotify. Hear High-quality AI Cover Song Create in Clicks, Not Hours No more complex software. Just upload a song, pick a voice, and click \"Generate.\" Our AI song cover generator handles the hard work, delivering your new track in seconds. Generate Your AI Cover Fast Best AI Song Cover Generator AI Song Cover Generator Made for Every Creator Our AI Song Cover Generator is designed for you.",
+      "linkCount": 90
+    }
+  ],
+  "network": [
+    {
+      "method": "GET",
+      "url": "https://bzrcdn.openai.com/pixel-config/v1/M1JPgsgaq6pWFzL67CUZoi.json",
+      "type": "fetch",
+      "page": "/ai-song-cover-generator",
+      "status": 200,
+      "contentType": "application/json",
+      "shape": [
+        "automatic_advanced_matching_enabled"
+      ],
+      "sample": "{\"automatic_advanced_matching_enabled\":true}"
+    },
+    {
+      "method": "GET",
+      "url": "https://www.openmusic.ai/api/activities/invite/current",
+      "type": "fetch",
+      "page": "/ai-song-cover-generator",
+      "status": 200,
+      "contentType": "application/json",
+      "shape": [
+        "code",
+        "message",
+        "data"
+      ],
+      "sample": "{\"code\":200,\"message\":\"success\",\"data\":null}"
+    },
+    {
+      "method": "GET",
+      "url": "https://www.openmusic.ai/common-api/v1/price?group=1",
+      "type": "fetch",
+      "page": "/ai-song-cover-generator",
+      "status": 200,
+      "contentType": "application/json",
+      "shape": [
+        "code",
+        "message",
+        "data",
+        "data.first_time",
+        "data.monthly_first_purchase_eligible",
+        "data.plans",
+        "data.groups",
+        "data.groups.Starter",
+        "data.groups.Hobby",
+        "data.groups.Professional",
+        "data.groups.Studio",
+        "data.free",
+        "data.free.rank_name",
+        "data.free.max_online_users",
+        "data.free.max_team_members",
+        "data.free.permission",
+        "data.is_logged_in",
+        "error_code"
+      ],
+      "sample": "{\"code\":200,\"message\":\"success\",\"data\":{\"first_time\":true,\"monthly_first_purchase_eligible\":1,\"plans\":[{\"id\":3,\"rank_name\":\"Starter\",\"duration\":\"1 months\",\"price\":14.99,\"original_price\":14.99,\"first_price\":0,\"trial_days\":0,\"max_online_users\":0,\"max_team_members\":0,\"permission\":{\"creation\":{\"credits\":2000,\"api_credits\":0}},\"is_actived\":true,\"subscription_change_info\":null},{\"id\":4,\"rank_name\":\"Hobby\",\"duration\":\"1 months\",\"price\":29.99,\"original_price\":29.99,\"first_price\":0,\"trial_days\":0,\"max_online_users\":0,\"max_team_members\":0,\"permission\":{\"creation\":{\"credits\":5000,\"api_credits\":0}},\"is_actived\":true,\"subscription_change_info\":null},{\"id\":5,\"rank_name\":\"Professional\",\"duration\":\"1 months\",\"price\":49.99,\"original_price\":49.99,\"first_price\":0,\"trial_days\":0,\"max_online_users\":0,\"max_team_members\":0,\"permission\":{\"creation\":{\"credits\":12000,\"api_credits\":0}},\"is_actived\":true,\"subscript"
+    },
+    {
+      "method": "GET",
+      "url": "https://www.openmusic.ai/api/music/showcase-songs?musicType=song",
+      "type": "fetch",
+      "page": "/ai-music-generator",
+      "status": 200,
+      "contentType": "application/json",
+      "shape": [
+        "code",
+        "message",
+        "data",
+        "data[].id",
+        "data[].taskId",
+        "data[].workspaceId",
+        "data[].title",
+        "data[].lyrics",
+        "data[].tags",
+        "data[].duration",
+        "data[].status",
+        "data[].createdAt",
+        "data[].updatedAt",
+        "data[].audioUrl",
+        "data[].remixAudioUrl",
+        "data[].sourceStreamAudioUrl",
+        "data[].imageUrl",
+        "data[].providerId",
+        "data[].instrumental",
+        "data[].mode",
+        "data[].model",
+        "data[].songTaskType",
+        "data[].audioDownloadUnlockedAt",
+        "data[].commercialLicenseUnlockedAt",
+        "data[].source",
+        "data[].isLiked",
+        "data[].isDisliked",
+        "data[].isPlayed",
+        "data[].playCount",
+        "data[].likeCount",
+        "data[].hasTimestampedLyrics",
+        "data[].prompt",
+        "data[].errorMsg",
+        "data[].task"
+      ],
+      "sample": "{\"code\":200,\"message\":\"success\",\"data\":[{\"id\":\"690759\",\"taskId\":\"371234\",\"workspaceId\":null,\"title\":\"Fish Double-Loop\",\"lyrics\":null,\"tags\":[\"keep original\"],\"duration\":181,\"status\":\"COMPLETED\",\"createdAt\":1776676061,\"updatedAt\":1781689766,\"audioUrl\":\"https://cdn-media.openmusic.ai/openmusic/ugc/songs/1776676188789-jrfsui-d87acdbfacd76464.mp3\",\"remixAudioUrl\":null,\"sourceStreamAudioUrl\":\"https://audiopipe.suno.ai/?item_id=6dc13bab-2245-4116-908f-df6910b7d61c\",\"imageUrl\":\"https://cdn-media.openmusic.ai/openmusic/ugc/songs/1776676134455-a0wk7w-1a6ac2a98f75b67c.png\",\"providerId\":\"6dc13bab-2245-4116-908f-df6910b7d61c\",\"instrumental\":false,\"mode\":\"UNKNOWN\",\"model\":\"V2\",\"songTaskType\":\"cover\",\"audioDownloadUnlockedAt\":null,\"commercialLicenseUnlockedAt\":null,\"source\":\"default\",\"isLiked\":false,\"isDisliked\":false,\"isPlayed\":true,\"playCount\":0,\"likeCount\":0,\"hasTimestampedLyrics\":true,\"prompt\":\"[V"
+    },
+    {
+      "method": "GET",
+      "url": "https://cdn-media.openmusic.ai/openmusic/showcases/1762155954847-2vk6zj-6a5675dc8d7c689f.mp3",
+      "type": "fetch",
+      "page": "/ai-vocal-remover",
+      "status": 200,
+      "contentType": "audio/mpeg"
+    },
+    {
+      "method": "GET",
+      "url": "https://cdn-media.openmusic.ai/openmusic/showcases/1762155966568-4f86kd-863fc6cdaa0ebae3.mp3",
+      "type": "fetch",
+      "page": "/ai-vocal-remover",
+      "status": 200,
+      "contentType": "audio/mpeg"
+    },
+    {
+      "method": "POST",
+      "url": "https://bzr.openai.com/v1/sdk/events?pid=M1JPgsgaq6pWFzL67CUZoi&st=oaiq-web&sv=0.1.106&t=1798237816182&ec=2",
+      "type": "fetch",
+      "page": "/ai-vocal-remover",
+      "status": 0
+    },
+    {
+      "method": "GET",
+      "url": "https://cdn-media.openmusic.ai/openmusic/showcases/1762157309629-pcpski-Dancing-on-the-Breeze.mp3",
+      "type": "fetch",
+      "page": "/ai-mastering",
+      "status": 200,
+      "contentType": "audio/mpeg"
+    },
+    {
+      "method": "GET",
+      "url": "https://cdn-media.openmusic.ai/openmusic/showcases/1762157298981-3fxo9j-Dancing-on-the-Breeze-Mastered.mp3",
+      "type": "fetch",
+      "page": "/ai-mastering",
+      "status": 200,
+      "contentType": "audio/mpeg"
+    },
+    {
+      "method": "GET",
+      "url": "https://cdn-media.openmusic.ai/openmusic/showcases/1762157308424-y6a3vb-Neon-Nights.mp3",
+      "type": "fetch",
+      "page": "/ai-mastering",
+      "status": 200,
+      "contentType": "audio/mpeg"
+    },
+    {
+      "method": "GET",
+      "url": "https://cdn-media.openmusic.ai/openmusic/showcases/1762157301622-jfu9tp-Neon-Nights-Mastered.mp3",
+      "type": "fetch",
+      "page": "/ai-mastering",
+      "status": 200,
+      "contentType": "audio/mpeg"
+    },
+    {
+      "method": "GET",
+      "url": "https://cdn-media.openmusic.ai/openmusic/showcases/1762157302349-zo5h4j-Dive-in.mp3",
+      "type": "fetch",
+      "page": "/ai-mastering",
+      "status": 200,
+      "contentType": "audio/mpeg"
+    },
+    {
+      "method": "GET",
+      "url": "https://cdn-media.openmusic.ai/openmusic/showcases/1762157305136-541fpg-Dive-in-Mastered.mp3",
+      "type": "fetch",
+      "page": "/ai-mastering",
+      "status": 200,
+      "contentType": "audio/mpeg"
+    },
+    {
+      "method": "GET",
+      "url": "https://cdn-media.openmusic.ai/openmusic/showcases/1762157303488-eelt2h-Dawn-in-LA.mp3",
+      "type": "fetch",
+      "page": "/ai-mastering",
+      "status": 200,
+      "contentType": "audio/mpeg"
+    },
+    {
+      "method": "GET",
+      "url": "https://cdn-media.openmusic.ai/openmusic/showcases/1762157306960-wnb9kn-Dawn-in-LA-Mastered.mp3",
+      "type": "fetch",
+      "page": "/ai-mastering",
+      "status": 200,
+      "contentType": "audio/mpeg"
+    },
+    {
+      "method": "POST",
+      "url": "https://bzr.openai.com/v1/sdk/events?pid=M1JPgsgaq6pWFzL67CUZoi&st=oaiq-web&sv=0.1.106&t=1798237817996&ec=2",
+      "type": "fetch",
+      "page": "/ai-mastering"
+    },
+    {
+      "method": "GET",
+      "url": "https://www.openmusic.ai/api/cover/train?isShow=1&page=1&pageSize=20",
+      "type": "fetch",
+      "page": "/ai-song-cover-generator",
+      "status": 200,
+      "contentType": "application/json",
+      "shape": [
+        "code",
+        "message",
+        "data",
+        "data[].id",
+        "data[].name",
+        "data[].status",
+        "data[].gender",
+        "data[].coverUrl",
+        "data[].sampleAudioUrl",
+        "data[].isPrivacy",
+        "data[].weight",
+        "data[].category",
+        "data[].isPublic",
+        "data[].createdAt",
+        "data[].updatedAt",
+        "meta",
+        "meta.pagination",
+        "meta.pagination.page",
+        "meta.pagination.pageSize",
+        "meta.pagination.total",
+        "meta.pagination.totalPages"
+      ],
+      "sample": "{\"code\":200,\"message\":\"success\",\"data\":[{\"id\":\"954\",\"name\":\"Tyla\",\"status\":4,\"gender\":2,\"coverUrl\":\"https://cdn-images.musiccreator.ai/upload/zFqZptn2A8ApU2UhygVKEO7pFkK0xz2L\",\"sampleAudioUrl\":\"https://cdn-images.musiccreator.ai/upload/qLKPi9tyjeIGwKx4FYfq9k76Cp9UT2FA\",\"isPrivacy\":2,\"weight\":39,\"category\":1,\"isPublic\":true,\"createdAt\":1766132352,\"updatedAt\":1766132352},{\"id\":\"952\",\"name\":\"Selena Gomez\",\"status\":4,\"gender\":2,\"coverUrl\":\"https://cdn-images.musiccreator.ai/upload/RAsnXb0eOJ3aP3lSF6QISFdRQvGf2eHg\",\"sampleAudioUrl\":\"https://cdn-images.musiccreator.ai/upload/j0p5pf6JmnNqm7K9484mGCHzNTTTOYQ1\",\"isPrivacy\":2,\"weight\":35,\"category\":1,\"isPublic\":true,\"createdAt\":1766131962,\"updatedAt\":1766131962},{\"id\":\"950\",\"name\":\"Sombr\",\"status\":4,\"gender\":1,\"coverUrl\":\"https://cdn-images.musiccreator.ai/upload/tFmcG4TQVXWd5Qf65kD5BMZzxAJpYDYy\",\"sampleAudioUrl\":\"https://cdn-images.musiccreator.a"
+    }
+  ]
+}
