@@ -1,0 +1,71 @@
+:root {
+  --color-1: #fcbb00; /* ×9 */
+  --color-2: #1a73e8; /* ×7 */
+  --color-3: #fc3b5b; /* ×6 */
+  --color-4: #4285f4; /* ×6 */
+  --color-5: #24ef73; /* ×5 */
+  --color-6: #edb200; /* ×5 */
+  --color-7: #00e676; /* ×4 */
+  --color-8: #1d1d1d; /* ×4 */
+  --color-9: #76fe7f; /* ×4 */
+  --color-10: #661811; /* ×4 */
+  --color-11: #e6e6e6; /* ×4 */
+  --color-12: #e6e8ec; /* ×4 */
+  --color-13: #dadce0; /* ×4 */
+  --color-14: #8e918f; /* ×4 */
+  --font-1: "montserratLatin", sans-serif;
+  --font-2: "montserratLatinExt", sans-serif;
+  --font-3: "montserratVietnamese", sans-serif;
+  --font-4: "montserratCyrillic", sans-serif;
+  --font-5: "montserratSymbols", sans-serif;
+  --font-6: "geistSans", sans-serif;
+  --font-7: "inherit", sans-serif;
+  --font-8: "Google Sans", sans-serif;
+  --font-9: "montserratLatin Fallback", sans-serif;
+  --font-10: "geistSans Fallback", sans-serif;
+  --breakpoint-1: 600px;
+}
+
+/* Custom properties found on the source site */
+:root {
+  --font-Montserrat-latin: "montserratLatin","montserratLatin Fallback";
+  --font-Montserrat-latin-ext: "montserratLatinExt";
+  --font-Montserrat-vietnamese: "montserratVietnamese";
+  --font-Montserrat-cyrillic: "montserratCyrillic";
+  --font-Montserrat-symbols: "montserratSymbols";
+  --font-geist-sans: "geistSans","geistSans Fallback";
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-translate-z: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-scale-z: 1;
+  --tw-rotate-x: initial;
+  --tw-rotate-y: initial;
+  --tw-rotate-z: initial;
+  --tw-skew-x: initial;
+  --tw-skew-y: initial;
+  --tw-space-y-reverse: 0;
+  --tw-space-x-reverse: 0;
+  --tw-divide-y-reverse: 0;
+  --tw-border-style: solid;
+  --tw-gradient-position: initial;
+  --tw-gradient-from: #0000;
+  --tw-gradient-via: #0000;
+  --tw-gradient-to: #0000;
+  --tw-gradient-stops: initial;
+  --tw-gradient-via-stops: initial;
+  --tw-gradient-from-position: 0%;
+  --tw-gradient-via-position: 50%;
+  --tw-gradient-to-position: 100%;
+  --tw-leading: initial;
+  --tw-font-weight: initial;
+  --tw-tracking: initial;
+  --tw-ordinal: initial;
+  --tw-slashed-zero: initial;
+  --tw-numeric-figure: initial;
+  --tw-numeric-spacing: initial;
+  --tw-numeric-fraction: initial;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-color: initial;
+}

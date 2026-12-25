@@ -1,0 +1,22 @@
+age: 55377
+alt-svc: h3=":443"; ma=86400
+cache-control: private, no-store, no-cache
+cf-cache-status: HIT
+cf-ray: a6fb49ccba0cc4ac-PDX
+connection: keep-alive
+content-type: text/html; charset=utf-8
+date: Fri, 25 Dec 2026 22:30:05 GMT
+last-modified: Fri, 25 Dec 2026 12:07:45 GMT
+link: </_next/static/media/22a5144ee8d83bca-s.p.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", </_next/static/media/904be59b21bd51cb-s.p.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", <https://cdn-media.openmusic.ai/openmusic/images/home/BG-HOME-mobile.png>; rel=preload; as="image"; fetchpriority="high"; media="(max-width: 767px)", <https://cdn-media.openmusic.ai/openmusic/images/home/BG-HOME-tablet.png>; rel=preload; as="image"; fetchpriority="high"; media="(min-width: 768px) and (max-width: 1279px)", <https://cdn-media.openmusic.ai/openmusic/images/home/BG-HOME.png>; rel=preload; as="image"; fetchpriority="high"; media="(min-width: 1280px)", </_next/static/css/98a84c6d97a1443f.css>; rel=preload; as="style", </_next/static/css/291801dab1e9ab2d.css>; rel=preload; as="style"
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=sW96e5Et%2Fcyyf%2BUSsWu8plVEKwOHhOoF86psp8XMLyidt8m4CPUrmqAz%2Fyq63JeTE54AEJ8O%2FGj%2FmFVGA5yb8uk9%2BFUwhblI8CA6MaLIKFu4FnjEqWLfgAQo9WN1kRVepfQ%3D"}]}
+server: cloudflare
+server-timing: cfCacheStatus;desc="HIT", cfEdge;dur=16,cfOrigin;dur=0
+transfer-encoding: chunked
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding
+x-content-type-options: nosniff
+x-middleware-rewrite: /en
+x-next-url: https://openmusic-next-pro-rf489:3000/
+x-openmusic-public-html: 0
+x-powered-by: Next.js
+x-public-html-cache: candidate
